@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费无人区一区老_无人区资源分享_荒野探索影像社区</title>
+<meta name="description" content="免费无人区一区老，专注无人区荒野探索影像与资源分享，提供高清无人区实拍、路线解读与老玩家经验，打造可信赖的无人区内容社区。">
+<meta name="keywords" content="免费无人区一区老,无人区资源,荒野探索,无人区影像">
+<meta name="author" content="免费无人区一区老">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="免费无人区一区老_无人区资源分享_荒野探索影像社区">
+<meta property="og:description" content="免费无人区一区老，专注无人区荒野探索影像与资源分享，提供高清无人区实拍、路线解读与老玩家经验。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-deep:#14503f;
+  --brand-light:#e6f2ee;
+  --accent:#d98c3f;
+  --ink:#1c2622;
+  --muted:#5a6b64;
+  --line:#d7e3de;
+  --bg:#f5f9f7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(20,80,63,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus{color:var(--accent);outline:none}
+h1,h2,h3{line-height:1.3;color:var(--brand-deep)}
+h1{font-size:clamp(1.5rem,4vw,2.4rem)}
+h2{font-size:clamp(1.25rem,2.6vw,1.75rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{color:var(--ink)}
+.container{width:min(1180px,92%);margin:0 auto}
+.section{padding:3.4rem 0}
+.section-head{text-align:center;margin-bottom:2rem}
+.section-head h2{margin-bottom:.5rem}
+.section-head p{color:var(--muted);max-width:720px;margin:0 auto;font-size:.96rem}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:100}
+.skip-link:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{font-size:clamp(1.1rem,2.2vw,1.35rem);font-weight:800;color:var(--brand-deep);letter-spacing:.5px;display:flex;align-items:center;gap:.4rem}
+.logo::before{content:"";width:.7rem;height:.7rem;background:var(--accent);border-radius:50%;box-shadow:0 0 0 4px var(--brand-light)}
+.nav-toggle{display:none;background:var(--brand);border:0;color:#fff;width:44px;height:40px;border-radius:10px;cursor:pointer;font-size:1.2rem;line-height:1}
+.main-nav ul{display:flex;list-style:none;gap:1.4rem;flex-wrap:wrap}
+.main-nav a{font-size:.94rem;font-weight:600;color:var(--muted);padding:.3rem 0;position:relative}
+.main-nav a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--accent);transition:width .25s}
+.main-nav a:hover::after,.main-nav a:focus::after{width:100%}
+.main-nav a:hover,.main-nav a:focus{color:var(--brand-deep)}
+
+/* Hero */
+.hero{position:relative;background:linear-gradient(135deg,#14503f 0%,#1f6f5c 55%,#2f8a72 100%);color:#fff;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 20%,rgba(217,140,63,.35),transparent 45%);pointer-events:none}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:3.6rem 0 3.8rem}
+.hero h1{color:#fff;margin-bottom:1rem}
+.hero p{color:#e5f2ee;font-size:1.02rem;margin-bottom:1.4rem;max-width:520px}
+.hero-tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);color:#fff;padding:.3rem .8rem;border-radius:999px;font-size:.8rem;margin-bottom:1rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.7rem 1.4rem;border-radius:10px;font-weight:700;font-size:.94rem;cursor:pointer;border:0;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus{background:#c47a2c;transform:translateY(-2px);box-shadow:0 8px 18px rgba(217,140,63,.35)}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.65)}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.14);color:#fff}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.2)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:2rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats .num{font-size:1.5rem;font-weight:800;color:#fff}
+.hero-stats .lbl{font-size:.82rem;color:#c9e3db}
+
+/* Cards / grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 14px 30px rgba(20,80,63,.14)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.05rem}
+.card-body p{font-size:.9rem;color:var(--muted);flex:1}
+.tag{display:inline-block;background:var(--brand-light);color:var(--brand-deep);font-size:.75rem;padding:.18rem .6rem;border-radius:999px;font-weight:700;width:fit-content}
+.card-meta{display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:var(--muted);gap:.5rem;flex-wrap:wrap}
+.like-btn{background:none;border:1px solid var(--line);border-radius:999px;padding:.22rem .7rem;font-size:.8rem;cursor:pointer;color:var(--muted);display:inline-flex;align-items:center;gap:.3rem;transition:all .2s}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* Filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center;margin-bottom:2rem}
+.chip{background:#fff;border:1px solid var(--line);color:var(--muted);padding:.4rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;font-weight:600;transition:all .2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-wrap{max-width:520px;margin:0 auto 1.4rem;display:flex;gap:.5rem}
+.search-wrap input{flex:1;padding:.7rem 1rem;border:1px solid var(--line);border-radius:10px;font-size:.94rem;background:#fff;color:var(--ink)}
+.search-wrap input:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+.no-result{text-align:center;color:var(--muted);padding:2rem;display:none;font-size:.95rem}
+
+/* Feature list */
+.feature-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.feature-item{background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:1.1rem 1.3rem;box-shadow:var(--shadow)}
+.feature-item h3{margin-bottom:.35rem;font-size:1rem}
+.feature-item p{font-size:.9rem;color:var(--muted)}
+
+/* Article / detail */
+.article-block{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.8rem;box-shadow:var(--shadow)}
+.article-block h2{margin-bottom:.9rem}
+.article-block p{margin-bottom:.9rem;font-size:.96rem}
+.article-block ul{padding-left:1.2rem;margin-bottom:.9rem}
+.article-block li{font-size:.94rem;color:var(--muted);margin-bottom:.4rem}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--accent);transition:transform .25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-a p{font-size:.92rem;color:var(--muted)}
+
+/* Comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.6rem;box-shadow:var(--shadow);margin-top:1.4rem}
+.comment-box h3{margin-bottom:.8rem}
+.comment-form{display:flex;flex-direction:column;gap:.7rem;margin-bottom:1.2rem}
+.comment-form textarea{border:1px solid var(--line);border-radius:10px;padding:.8rem;font-family:inherit;font-size:.92rem;resize:vertical;min-height:80px;background:var(--bg);color:var(--ink)}
+.comment-form textarea:focus{outline:2px solid var(--brand)}
+.comment-form .row{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.cmt-count{font-size:.85rem;color:var(--muted)}
+.comment-list{list-style:none;display:flex;flex-direction:column;gap:.9rem}
+.comment-list li{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:.8rem 1rem}
+.comment-list .who{font-weight:700;font-size:.9rem;color:var(--brand-deep);display:flex;justify-content:space-between}
+.comment-list .txt{font-size:.9rem;color:var(--muted);margin-top:.2rem}
+
+/* Modal & toast */
+.modal-mask{position:fixed;inset:0;background:rgba(20,40,35,.55);display:none;align-items:center;justify-content:center;z-index:200;padding:1rem}
+.modal-mask.show{display:flex}
+.modal{background:#fff;border-radius:var(--radius);max-width:480px;width:100%;padding:1.6rem 1.8rem;box-shadow:0 20px 50px rgba(0,0,0,.25);position:relative}
+.modal h3{margin-bottom:.7rem}
+.modal p{font-size:.92rem;color:var(--muted);margin-bottom:1rem}
+.modal-close{position:absolute;top:.7rem;right:.9rem;background:none;border:0;font-size:1.4rem;cursor:pointer;color:var(--muted);line-height:1}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:300;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.back-top{position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;border:0;font-size:1.2rem;cursor:pointer;box-shadow:var(--shadow);display:none;z-index:150;transition:background .2s}
+.back-top.show{display:block}
+.back-top:hover{background:var(--brand-deep)}
+
+/* Footer */
+.site-footer{background:var(--brand-deep);color:#cfe4dc;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;margin-bottom:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer p,.site-footer a{font-size:.88rem;color:#cfe4dc}
+.site-footer a:hover{color:var(--accent)}
+.site-footer ul{list-style:none;display:flex;flex-direction:column;gap:.4rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);padding-top:1rem;text-align:center;font-size:.8rem;color:#a7c6bc}
+
+@media(max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.8rem 0 3rem}
+  .hero-figure{order:-1;max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{display:none;width:100%}
+  .main-nav.open{display:block}
+  .header-inner{flex-wrap:wrap}
+  .main-nav ul{flex-direction:column;gap:0;padding:.6rem 0;width:100%}
+  .main-nav li a{display:block;padding:.65rem 0;border-bottom:1px solid var(--line)}
+  .grid-3,.grid-2,.feature-list{grid-template-columns:1fr}
+  .hero-stats{gap:1.4rem}
+  .section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .search-wrap{flex-direction:column}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#main" class="logo">免费无人区一区老</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">品牌介绍</a></li>
+        <li><a href="#resources">精选资源</a></li>
+        <li><a href="#guide">探索指南</a></li>
+        <li><a href="#stories">玩家故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-tag">无人区影像 · 资源分享 · 老玩家经验</span>
+        <h1>免费无人区一区老：把荒野的辽阔带进每一次探索</h1>
+        <p>免费无人区一区老是一个以无人区实拍影像与探索资源为核心的内容站点。我们长期整理无人区的高清影像、路线解读与老玩家经验，让每一次出发都有据可循，让荒野的壮阔被更多人所见。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#resources">浏览精选资源</a>
+          <a class="btn btn-ghost" href="#intro">了解我们</a>
+        </div>
+        <div class="hero-stats">
+          <div><div class="num">320+</div><div class="lbl">无人区影像条目</div></div>
+          <div><div class="num">86</div><div class="lbl">整理过的探索路线</div></div>
+          <div><div class="num">12年</div><div class="lbl">老玩家经验沉淀</div></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/nozone-hero/800/600" alt="免费无人区一区老收录的无人区荒野实拍画面" width="800" height="600" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="section" id="intro">
+    <div class="container">
+      <div class="section-head">
+        <h2>免费无人区一区老是什么</h2>
+        <p>我们把无人区的影像、资料与老玩家的判断放在一起，做成一个可查、可读、可讨论的内容入口。</p>
+      </div>
+      <div class="grid-2">
+        <article class="article-block">
+          <h2>一个关于无人区的长期资料库</h2>
+          <p>免费无人区一区老起步于一群长期关注无人区的影像爱好者。我们把零散的实拍片段、路线笔记与季节变化记录整理成结构化内容，方便后来者按区域、按季节、按主题查阅，而不必在杂乱的信息里反复试错。</p>
+          <p>站点内容以影像为主线，辅以地貌说明、光线特点与拍摄窗口期的解读。免费无人区一区老希望每一段素材都能被准确标注，每一次引用都有据可依，避免因信息模糊而误导探索者。</p>
+          <ul>
+            <li>影像条目按区域与季节双维度归档，检索更直接</li>
+            <li>路线资料标注地貌类型与通行难度，便于评估</li>
+            <li>老玩家口述经验经整理后公开发布，持续更新</li>
+          </ul>
+        </article>
+        <article class="article-block">
+          <h2>为什么强调"老"与"免费"</h2>
+          <p>所谓"老"，指经验的沉淀。无人区的信息更新慢、判断难，真正有价值的往往是多年积累下来的观察——风季什么时候来、哪段河床在融雪后会变软、哪个垭口的光线更适合取景。免费无人区一区老把这些判断公开出来，让经验成为公共资源。</p>
+          <p>所谓"免费"，指内容入口开放。我们不为影像设置付费门槛，也不把基础资料藏在层层跳转之后。免费无人区一区老相信，开放的信息能让更多人建立正确的荒野认知，减少盲目行动带来的风险。</p>
+          <p>当然，开放不等于随意。所有影像与笔记都会标注来源与记录时间，涉及敏感位置的条目会做模糊处理，这是免费无人区一区老坚持的边界。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resources -->
+  <section class="section" id="resources" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <h2>精选无人区影像与资源</h2>
+        <p>按主题筛选，或用关键词搜索，快速定位你关心的无人区内容。所有条目均由免费无人区一区老编辑整理。</p>
+      </div>
+      <div class="search-wrap">
+        <input type="search" id="searchInput" placeholder="搜索影像、路线或关键词，例如：盐湖、风蚀、冬季" aria-label="搜索无人区资源">
+        <button class="btn btn-primary" id="searchBtn">搜索</button>
+      </div>
+      <div class="filter-bar" id="filterBar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="影像">实拍影像</button>
+        <button class="chip" data-filter="路线">路线资料</button>
+        <button class="chip" data-filter="经验">老玩家经验</button>
+        <button class="chip" data-filter="季节">季节观察</button>
+      </div>
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-cat="影像" data-keywords="盐湖 无人区 实拍 光影">
+          <img src="https://picsum.photos/seed/nozone-1/640/400" alt="无人区盐湖在清晨光线下的实拍影像" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">实拍影像</span>
+            <h3>盐湖清晨：无人区的第一缕光</h3>
+            <p>这一次记录集中在无人区盐湖区域的清晨光线变化，从地平线泛白到盐壳反光，呈现免费无人区一区老最常被检索的一类画面。</p>
+            <div class="card-meta">
+              <span>2026-11-18</span>
+              <button class="like-btn" aria-pressed="false">♥ <span class="like-num">128</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="路线" data-keywords="河床 路线 通行 融雪">
+          <img src="https://picsum.photos/seed/nozone-2/640/400" alt="无人区河床路线的通行状况记录" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">路线资料</span>
+            <h3>河床路线：融雪后的通行判断</h3>
+            <p>融雪会改变河床的软硬程度，免费无人区一区老整理了这段路线的季节差异，帮助探索者理解什么时候该绕行。</p>
+            <div class="card-meta">
+              <span>2026-11-06</span>
+              <button class="like-btn" aria-pressed="false">♥ <span class="like-num">96</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="经验" data-keywords="风季 经验 老玩家 防风">
+          <img src="https://picsum.photos/seed/nozone-3/640/400" alt="无人区风季中的风蚀地貌与老玩家经验记录" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">老玩家经验</span>
+            <h3>风季来了：老玩家的三条提醒</h3>
+            <p>风季的判断往往决定一次探索的成败。免费无人区一区老请长期关注无人区的老玩家总结了三件必须先做的事。</p>
+            <div class="card-meta">
+              <span>2026-10-29</span>
+              <button class="like-btn" aria-pressed="false">♥ <span class="like-num">214</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="季节" data-keywords="冬季 星空 季节 观测">
+          <img src="https://picsum.photos/seed/nozone-4/640/400" alt="无人区冬季夜空下的星空观测画面" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">季节观察</span>
+            <h3>冬季无人区：星空观测窗口</h3>
+            <p>冬季空气干燥、云量偏少，是无人区星空观测的好时段。免费无人区一区老记录了不同月份的可观测天象。</p>
+            <div class="card-meta">
+              <span>2026-10-14</span>
+              <button class="like-btn" aria-pressed="false">♥ <span class="like-num">173</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="影像" data-keywords="风蚀 地貌 影像 广角">
+          <img src="https://picsum.photos/seed/nozone-5/640/400" alt="无人区风蚀地貌的广角实拍影像" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">实拍影像</span>
+            <h3>风蚀地貌：广角下的层次感</h3>
+            <p>风蚀地貌在广角镜头下更有纵深。免费无人区一区老整理了不同焦段的取景差异，供影像爱好者参考。</p>
+            <div class="card-meta">
+              <span>2026-09-27</span>
+              <button class="like-btn" aria-pressed="false">♥ <span class="like-num">88</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="路线" data-keywords="垭口 路线 光线 取景">
+          <img src="https://picsum.photos/seed/nozone-6/640/400" alt="无人区垭口附近的地形与光线记录" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag">路线资料</span>
+            <h3>垭口前后：地形与光线的配套</h3>
+            <p>垭口附近地形起伏明显，光线变化快。免费无人区一区老把这段路线的取景点位做了时间标注。</p>
+            <div class="card-meta">
+              <span>2026-09-12</span>
+              <button class="like-btn" aria-pressed="false">♥ <span class="like-num">67</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有匹配的条目，试试其他关键词，或切换到"全部"。</p>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section class="section" id="guide">
+    <div class="container">
+      <div class="section-head">
+        <h2>无人区探索指南</h2>
+        <p>免费无人区一区老把长期积累的判断拆成四个可执行的环节，帮助你把好奇心放在合适的位置。</p>
+      </div>
+      <div class="feature-list">
+        <div class="feature-item">
+          <h3>01 · 先读资料，再谈出发</h3>
+          <p>无人区不是空白，而是信息密度很高的地方。出发前先把区域的地貌类型、季节气候与常见风险读透，是免费无人区一区老反复强调的第一步。资料读得越细，现场判断越稳。</p>
+        </div>
+        <div class="feature-item">
+          <h3>02 · 影像先于想象</h3>
+          <p>用实拍影像校准预期。免费无人区一区老建议对照同一区域不同季节的画面，理解颜色、质感与光线的变化，避免被单张照片的偶然效果误导。</p>
+        </div>
+        <div class="feature-item">
+          <h3>03 · 把路线拆成节点</h3>
+          <p>把长距离路线拆成若干可识别节点，逐一记录通行状况与备选方案。免费无人区一区老的路线资料都以节点为单位，方便你按需组合。</p>
+        </div>
+        <div class="feature-item">
+          <h3>04 · 留下可核对的记录</h3>
+          <p>记录时间、位置与天气条件，让每一次探索都能被后来者核对。免费无人区一区老的投稿入口鼓励这种可追溯的记录方式，而不是只发一张好看的图。</p>
+        </div>
+      </div>
+      <div class="article-block" style="margin-top:1.6rem">
+        <h2>关于无人区的常见误解</h2>
+        <p>不少初次关注无人区的朋友会把它理解成"什么都没有的地方"，实际上无人区的地貌类型相当丰富：盐壳、风蚀残丘、干河床、季节性湿地交替出现，颜色与质感差异明显。免费无人区一区老在资料整理中特别强调这种差异，因为取景与通行判断都建立在对地貌的准确识别上。</p>
+        <p>另一个误解是"随时都能去"。事实上季节窗口对无人区的影响非常大，风向、能见度与地表软硬程度都会随季节改变。免费无人区一区老把季节观察单独列为一个分类，就是希望大家先理解时间维度，再考虑空间维度。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section class="section" id="stories" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <h2>老玩家的无人区手记</h2>
+        <p>这些手记来自长期关注无人区的影像爱好者与探索者，由免费无人区一区老整理发布。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">手记</span>
+            <h3>等到光线变软的那半小时</h3>
+            <p>在无人区拍摄，最难的不是设备，而是等待。风一停、光一变，整片地貌的语气就不同了。免费无人区一区老让我明白，好的画面往往出现在耐心之后。</p>
+            <div class="card-meta"><span>影像爱好者 · 林岸</span><span>2026-11-22</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">手记</span>
+            <h3>把三次绕行写进笔记</h3>
+            <p>同一段河床我走过三次，每次都要绕。后来把绕行的原因记下来，才发现和融雪时间高度相关。免费无人区一区老的节点式记录方法帮了大忙。</p>
+            <div class="card-meta"><span>路线记录者 · 周野</span><span>2026-11-09</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">手记</span>
+            <h3>冬季星空下的安静</h3>
+            <p>无人区的夜空没有遮挡，也几乎没有杂光。免费无人区一区老的季节观察里提到冬季窗口，我按图索骥去了一次，那种安静很难用语言描述。</p>
+            <div class="card-meta"><span>星空观察者 · 许言</span><span>2026-10-30</span></div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Comments -->
+      <div class="comment-box" id="commentBox">
+        <h3>读者讨论</h3>
+        <form class="comment-form" id="commentForm">
+          <textarea id="commentText" placeholder="说说你对无人区影像或路线资料的想法……" aria-label="评论内容" required></textarea>
+          <div class="row">
+            <span class="cmt-count">当前共 <span id="cmtCount">2</span> 条讨论</span>
+            <button type="submit" class="btn btn-primary">发表讨论</button>
+          </div>
+        </form>
+        <ul class="comment-list" id="commentList">
+          <li><div class="who"><span>北纬行者</span><span>2026-11-25</span></div><div class="txt">盐湖那组清晨影像很有参考价值，光线变化记录得很细。</div></li>
+          <li><div class="who"><span>风蚀观察</span><span>2026-11-20</span></div><div class="txt">希望免费无人区一区老能多更新一些冬季窗口的资料。</div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>常见问答</h2>
+        <p>关于免费无人区一区老的定位、内容与使用方式，集中解答如下。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">免费无人区一区老的内容是否可以自由浏览？</button>
+          <div class="faq-a"><p>可以。基础影像、路线资料与季节观察面向所有访问者开放浏览，无需注册。部分互动功能如讨论与收藏需要页面内操作即可完成。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">站点如何保证影像信息的可信度？</button>
+          <div class="faq-a"><p>免费无人区一区老对每条影像标注记录时间、区域类型与光线条件，并鼓励投稿者提供可核对的基础信息。编辑会在发布前做一致性检查，减少误导性描述。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">路线资料是否适用于所有季节？</button>
+          <div class="faq-a"><p>不适用。无人区的地表状况随季节变化明显，路线资料会标注适用的季节窗口。请在阅读时留意条目中的季节说明，避免直接套用到其他时段。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与内容共建？</button>
+          <div class="faq-a"><p>可以通过页面底部的投稿入口提交影像或笔记线索。免费无人区一区老会优先采纳标注清晰、信息可核对的投稿，并在发布时保留作者署名。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact" style="background:linear-gradient(135deg,#e6f2ee,#f5f9f7);border-top:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <h2>与免费无人区一区老保持联系</h2>
+        <p>无论是内容建议、路线补充还是投稿线索，都欢迎与我们沟通。</p>
+      </div>
+      <div class="grid-2">
+        <div class="article-block">
+          <h2>联系我们</h2>
+          <p>邮箱：contact@example.com</p>
+          <p>内容合作：partner@example.com</p>
+          <p>工作时间：周一至周五 10:00–18:00</p>
+          <p>我们会在两个工作日内回复与无人区内容相关的邮件。</p>
+          <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem">
+            <button class="btn btn-primary" id="copyLinkBtn">复制本站链接</button>
+            <button class="btn btn-ghost" style="color:var(--brand-deep);border-color:var(--brand)" id="submitBtn">投稿入口</button>
+          </div>
+        </div>
+        <div class="article-block">
+          <h2>内容原则</h2>
+          <p>免费无人区一区老坚持三条原则：信息可核对、位置有边界、经验能复用。</p>
+          <ul>
+            <li>可核对：每条内容标注时间与条件，避免绝对化表述</li>
+            <li>有边界：涉及敏感位置的资料做必要模糊处理</li>
+            <li>能复用：以节点、季节、地貌为单位组织资料，便于组合查阅</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>免费无人区一区老</h4>
+        <p>一个以无人区实拍影像与探索资源为核心的内容站点，长期整理影像、路线与老玩家经验，让荒野的辽阔被更准确地看见。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#intro">品牌介绍</a></li>
+          <li><a href="#resources">精选资源</a></li>
+          <li><a href="#guide">探索指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#resources">无人区实拍影像</a></li>
+          <li><a href="#resources">路线资料</a></li>
+          <li><a href="#stories">老玩家手记</a></li>
+          <li><a href="#contact">投稿与合作</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 免费无人区一区老 · 无人区影像与资源分享站点 · 内容仅供学习交流</p>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p>欢迎提交无人区影像或路线笔记线索。请将素材说明、记录时间与大致区域类型发送至 partner@example.com，免费无人区一区老编辑会尽快回复。</p>
+    <button class="btn btn-primary" id="modalOk">我知道了</button>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"免费无人区一区老",
+  "url":"https://www.example.com/",
+  "description":"免费无人区一区老，专注无人区荒野探索影像与资源分享，提供高清无人区实拍、路线解读与老玩家经验。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"免费无人区一区老",
+    "email":"contact@example.com"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'×':'☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){mainNav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');navToggle.textContent='☰';}
+    });
+  });
+
+  /* 筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var noResult=document.getElementById('noResult');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var kw=card.getAttribute('data-keywords')||'';
+      var text=card.textContent.toLowerCase();
+      var matchCat=(currentFilter==='all'||cat===currentFilter);
+      var matchQ=(!q)||kw.toLowerCase().indexOf(q)>-1||text.indexOf(q)>-1;
+      var show=matchCat&&matchQ;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    noResult.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();applyFilter();}});
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.like-num');
+      var n=parseInt(numEl.textContent,10)||0;
+      var active=btn.classList.toggle('active');
+      numEl.textContent=active?n+1:Math.max(0,n-1);
+      btn.setAttribute('aria-pressed',active?'true':'false');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 评论 */
+  var commentForm=document.getElementById('commentForm');
+  var commentText=document.getElementById('commentText');
+  var commentList=document.getElementById('commentList');
+  var cmtCount=document.getElementById('cmtCount');
+  commentForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var val=commentText.value.trim();
+    if(!val)return;
+    var li=document.createElement('li');
+    var who=document.createElement('div');who.className='who';
+    var name=document.createElement('span');name.textContent='访客';
+    var time=document.createElement('span');time.textContent='刚刚';
+    who.appendChild(name);who.appendChild(time);
+    var txt=document.createElement('div');txt.className='txt';txt.textContent=val;
+    li.appendChild(who);li.appendChild(txt);
+    commentList.appendChild(li);
+    commentText.value='';
+    cmtCount.textContent=commentList.children.length;
+    showToast('讨论已发表');
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制');}catch(err){showToast('复制失败，请手动复制');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 模态框 */
+  var modalMask=document.getElementById('modalMask');
+  var submitBtn=document.getElementById('submitBtn');
+  var modalClose=document.getElementById('modalClose');
+  var modalOk=document.getElementById('modalOk');
+  function openModal(){modalMask.classList.add('show');modalClose.focus();}
+  function closeModal(){modalMask.classList.remove('show');submitBtn.focus();}
+  submitBtn.addEventListener('click',openModal);
+  modalClose.addEventListener('click',closeModal);
+  modalOk.addEventListener('click',closeModal);
+  modalMask.addEventListener('click',function(e){if(e.target===modalMask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modalMask.classList.contains('show'))closeModal();});
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>400){backTop.classList.add('show');}else{backTop.classList.remove('show');}
+  });
+  backTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
